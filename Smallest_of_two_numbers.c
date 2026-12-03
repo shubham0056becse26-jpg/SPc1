@@ -1,4 +1,4 @@
-/*Smallest of two numbers bookmark_border
+/*Smallest of two numbers
 Write a program to find the smallest of the two numbers.
 
 Input
