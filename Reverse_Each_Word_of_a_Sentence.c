@@ -25,11 +25,11 @@ int main() {
 
     while ((c = getchar()) != EOF) {
         if (c == ' ' || c == '\n') {
-            // Print the current word backwards
+      
             for (int i = count - 1; i >= 0; i--) {
                 putchar(word[i]);
             }
-            // Print the space or newline
+          
             putchar(c);
             count = 0;
 
@@ -42,7 +42,7 @@ int main() {
         }
     }
 
-    // Print remaining word if there was no newline at the end
+    
     for (int i = count - 1; i >= 0; i--) {
         putchar(word[i]);
     }
